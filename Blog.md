@@ -3,7 +3,7 @@
 
 <details>
 
-<summary> The first iteration of the actual visualizer for each of the algos is tentatively done. Inside are some details about my thought processes while building, notes on drawbacks or roadblocks, and how I decided to solve these issues. </summary>
+<summary> The first iteration of the actual visualizer for bubble sort is tentatively done. Inside are some details about my thought processes while building, notes on drawbacks or roadblocks, and how I decided to solve these issues. </summary>
 
 - I started by creating functions to generate a list of random numbers, and employed useState to store the generated "sortingArray", and mapped over these values in the jsx to create a column for each.
 
@@ -143,7 +143,7 @@
 
 <details>
 
-<summary> The second iteration of the visualizer is mostly complete. In this iteration of the component I wanted to improve the animation of array columns as they were being sorted. I also wanted to address the issues I've found with the architecture, noted at the end of the previous post. Inside you'll find some details about the process. </summary>
+<summary> The second iteration of the bubble sort visualizer is mostly complete. In this iteration of the component I wanted to improve the animation of array columns as they were being sorted. I also wanted to address the issues I've found with the architecture, noted at the end of the previous post. Inside you'll find some details about the process. </summary>
 
 ## Problem 1 - The visualization is jarring. It gets the point across, but it's not pretty.
 
