@@ -1,5 +1,4 @@
-
--11/23
+# Welcome! Here are the dev notes / blog posts
 
 <details>
 
